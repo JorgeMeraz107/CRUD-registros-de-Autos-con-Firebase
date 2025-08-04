@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    font-family: "Poetsen One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.crud-container{
+    width: 900px;
+    height: 700px;
+    background-color: white;
+    padding: 30px;
+    margin: 70px;
+    border-radius: 30px;
+    box-shadow: 5px 6px 8px 5px;
+}
+
+.crud-container h1{
+    text-align: center;
+    margin:30px;
+}
+
+.crud-container input{
+    width: 40%;
+    margin: 10px;
+    padding: 10px 14px;
+    border:  1px solid #ccc;
+    border-radius: 8px;
+}
+
+.crud-container input:focus{
+    outline: none;
+}
+
+.crud-container button{
+    width: 90px;
+    padding: 8px;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 6px;
+}
+
+.crud-container table{
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px green;
+}
+
+.crud-container table th{
+    background-color: green;
+}
